@@ -1,0 +1,44 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (LARGE - exclude from git)
+data/CMMD/
+*.dcm
+*.npy
+*.h5
+*.keras
+*.weights.h5
+
+# Keep structure
+!data/.gitkeep
+!data/metadata/.gitkeep
+!models/.gitkeep
+!outputs/.gitkeep
+
+# Model files (LARGE)
+final_*.keras
+best_*.weights.h5
+test_predictions*.npy
+
+# Logs
+logs/
+
+# Keep visualizations and reports
+!*.png
+!*.txt
+
+# OS
+.DS_Store
+Thumbs.db

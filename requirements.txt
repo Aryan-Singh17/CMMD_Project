@@ -1,0 +1,12 @@
+tensorflow>=2.16.0
+keras>=3.0.0
+transformers==4.45.0
+opencv-python-headless
+pydicom
+scikit-learn
+pandas
+numpy
+tqdm
+matplotlib
+seaborn
+openpyxl

@@ -1,0 +1,11 @@
+======================================================================
+IMPROVED MODEL - COMPREHENSIVE EVALUATION REPORT
+Enhanced ResNet50 with Attention + Focal Loss + Data Balancing
+======================================================================
+
+MODEL IMPROVEMENTS:
+----------------------------------------------------------------------
+1. Focal Loss for extreme class imbalance
+2. Data augmentation for minority classes (1000 samples each)
+3. Enhanced class weights (3x for Triple Negative, 2x for HER2)
+4. Spatial + Channel attention mechanisms
